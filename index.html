@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Analytics Educators</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICLES */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+/* MOUSE GLOW */
+
+.cursor-glow{
+position:fixed;
+width:400px;
+height:400px;
+background:radial-gradient(circle,rgba(0,234,255,0.35),transparent 70%);
+pointer-events:none;
+transform:translate(-50%,-50%);
+z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:rgba(255,255,255,0.04);
+backdrop-filter:blur(20px);
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.logo{
+font-size:24px;
+font-weight:600;
+background:linear-gradient(90deg,#00eaff,#7b61ff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+nav ul{
+display:flex;
+gap:40px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:15px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00eaff;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:600;
+background:linear-gradient(90deg,#00eaff,#7b61ff,#ff3cac);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+font-size:18px;
+max-width:650px;
+opacity:0.8;
+}
+
+.btn{
+margin-top:35px;
+padding:14px 40px;
+border-radius:40px;
+border:none;
+background:linear-gradient(90deg,#00eaff,#7b61ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px rgba(0,234,255,0.6);
+}
+
+/* SECTION */
+
+.section{
+padding:120px 10%;
+text-align:center;
+}
+
+.cards{
+margin-top:60px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+/* GLASS CARDS */
+
+.card{
+padding:35px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.08);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.05);
+box-shadow:0 10px 40px rgba(0,234,255,0.35);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact{
+font-size:18px;
+margin-top:30px;
+}
+
+footer{
+text-align:center;
+padding:40px;
+opacity:0.6;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:14px 18px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+<div class="cursor-glow" id="glow"></div>
+
+<nav>
+
+<div class="logo">Analytics Educators</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Analytics Educators</h1>
+
+<p>
+Premium learning platform for Artificial Intelligence, Machine Learning,
+Programming and Data Technology.
+</p>
+
+<button class="btn">Start Learning</button>
+
+</section>
+
+<section class="section" id="courses">
+
+<h2>Our Courses</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>Master AI systems and neural networks.</p>
+</div>
+
+<div class="card">
+<h3>Machine Learning</h3>
+<p>Build predictive models using Python.</p>
+</div>
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Create modern full-stack websites.</p>
+</div>
+
+<div class="card">
+<h3>Python Programming</h3>
+<p>Beginner to advanced Python mastery.</p>
+</div>
+
+<div class="card">
+<h3>Java Programming</h3>
+<p>Strong object-oriented programming.</p>
+</div>
+
+<div class="card">
+<h3>SQL & Databases</h3>
+<p>Query and manage real databases.</p>
+</div>
+
+<div class="card">
+<h3>Excel Automation</h3>
+<p>Automate analytics using Excel tools.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="contact">
+
+<p>Email: analyticseducators@gmail.com</p>
+<p>Phone: +91 XXXXX XXXXX</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Analytics Educators
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX">💬</a>
+
+<script>
+
+/* PARTICLES */
+
+particlesJS("particles-js",{
+particles:{
+number:{value:90},
+color:{value:"#00eaff"},
+shape:{type:"circle"},
+opacity:{value:0.5},
+size:{value:3},
+line_linked:{
+enable:true,
+distance:150,
+color:"#00eaff",
+opacity:0.3,
+width:1
+},
+move:{
+enable:true,
+speed:2
+}
+}
+});
+
+/* CURSOR GLOW */
+
+const glow = document.getElementById("glow");
+
+document.addEventListener("mousemove", e=>{
+glow.style.left = e.clientX+"px";
+glow.style.top = e.clientY+"px";
+});
+
+/* GSAP ANIMATIONS */
+
+gsap.from(".hero h1",{y:80,opacity:0,duration:1});
+gsap.from(".hero p",{y:40,opacity:0,duration:1,delay:0.3});
+gsap.from(".btn",{scale:0,opacity:0,duration:0.8,delay:0.6});
+
+</script>
+
+</body>
+</html>
